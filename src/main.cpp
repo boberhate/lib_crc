@@ -1,4 +1,3 @@
-#include <QCoreApplication>
 #include <iostream>
 #include "lib_crc.h"
 
@@ -7,8 +6,6 @@ using namespace crc;
 
 int main(int argc, char *argv[])
 {
-	QCoreApplication a(argc, argv);
-
 	std::cout << std::hex << "CRC metaprogramming" << std::endl;
 
 	std::string check1 = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.";
@@ -54,6 +51,5 @@ int main(int argc, char *argv[])
 	std::cout << crc16_ccitt.checksum(&c[0]) << std::endl;
 	std::cout << crc16_ccitt.checksum(s.c_str()) << std::endl;
 
-
-	return a.exec();
+	return 0;
 }

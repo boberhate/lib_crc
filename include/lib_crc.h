@@ -20,6 +20,7 @@
  */
 
 #include <iostream>
+#include <cstdint>
 
 
 namespace crc {
@@ -106,14 +107,14 @@ public:
 
 };
 
-using crc_8			= crc<std::uint8_t, 0x07, 0x0, false, false, 0x0>;
-using crc_8_cdma	= crc<std::uint8_t, 0x9b, 0xff, false, false, 0x0>;
-using crc_8_darc	= crc<std::uint8_t, 0x39, 0x0, true, true, 0x0>;
-using crc_16_ccitt	= crc<std::uint16_t, 0x1021, 0xffff, false, false, 0x0>;
-using crc_16_arc	= crc<std::uint16_t, 0x8005, 0x0, true, true, 0x0>;
-using crc_32		= crc<std::uint32_t, 0x04C11DB7, 0xFFFFFFFF, true, true, 0xFFFFFFFF>;
-using crc_32_bzip2	= crc<std::uint32_t, 0x04C11DB7, 0xFFFFFFFF, false, false, 0xFFFFFFFF>;
-using crc_32_posix	= crc<std::uint32_t, 0x04C11DB7, 0x0, false, false, 0xFFFFFFFF>;
+using crc_8        = crc<std::uint8_t, 0x07, 0x0, false, false, 0x0>;
+using crc_8_cdma   = crc<std::uint8_t, 0x9b, 0xff, false, false, 0x0>;
+using crc_8_darc   = crc<std::uint8_t, 0x39, 0x0, true, true, 0x0>;
+using crc_16_ccitt = crc<std::uint16_t, 0x1021, 0xffff, false, false, 0x0>;
+using crc_16_arc   = crc<std::uint16_t, 0x8005, 0x0, true, true, 0x0>;
+using crc_32       = crc<std::uint32_t, 0x04C11DB7, 0xFFFFFFFF, true, true, 0xFFFFFFFF>;
+using crc_32_bzip2 = crc<std::uint32_t, 0x04C11DB7, 0xFFFFFFFF, false, false, 0xFFFFFFFF>;
+using crc_32_posix = crc<std::uint32_t, 0x04C11DB7, 0x0, false, false, 0xFFFFFFFF>;
 
 } // namespace crc
 
